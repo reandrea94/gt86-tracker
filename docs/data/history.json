@@ -47,7 +47,7 @@
       "lat": 45.4629435,
       "lon": 11.4545974,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -104,7 +104,7 @@
       "lat": 44.663551,
       "lon": 10.8843845,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -165,7 +165,7 @@
       "lat": 45.6968629,
       "lon": 8.8042733,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -280,7 +280,7 @@
       "lat": 46.4857598,
       "lon": 11.3486521,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -577,7 +577,7 @@
       "lat": 41.9576157,
       "lon": 12.5281314,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -613,7 +613,7 @@
       "lat": 45.3983336,
       "lon": 10.985279,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -707,7 +707,7 @@
       "lat": 45.6885572,
       "lon": 9.8040661,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -983,7 +983,7 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1015,7 +1015,7 @@
       "lat": 45.7422895,
       "lon": 9.7593489,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1139,7 +1139,7 @@
       "lat": 43.2588589,
       "lon": 13.5068436,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1200,7 +1200,7 @@
       "lat": 43.1331981,
       "lon": 12.2088404,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1364,7 +1364,7 @@
       "lat": 44.7009906,
       "lon": 7.847054,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1594,7 +1594,7 @@
       "lat": 43.1572625,
       "lon": 12.460626,
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1658,7 +1658,7 @@
       "lon": 9.8040661,
       "first_seen": "2026-08-05",
       "last_seen": "2026-12-04",
-      "status": "active",
+      "status": "removed",
       "price_history": [
         {
           "date": "2026-08-05",
@@ -1668,7 +1668,8 @@
           "date": "2026-09-03",
           "price": 22900
         }
-      ]
+      ],
+      "removed_on": "2026-12-05"
     },
     "75f9c5c3-da89-4119-a367-a71801f358a7": {
       "id": "75f9c5c3-da89-4119-a367-a71801f358a7",
@@ -1724,7 +1725,7 @@
       "lat": 44.4061949,
       "lon": 8.9425704,
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1751,7 +1752,7 @@
       "lat": 45.6885572,
       "lon": 9.8040661,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1838,7 +1839,7 @@
       "lat": 44.1449543,
       "lon": 12.2226396,
       "first_seen": "2026-08-29",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1869,7 +1870,7 @@
       "lat": 45.2941779,
       "lon": 12.0326467,
       "first_seen": "2026-08-31",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1896,7 +1897,7 @@
       "lat": 37.5020618,
       "lon": 15.012498,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1951,7 +1952,7 @@
       "lat": 44.4625625,
       "lon": 10.6223949,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2010,7 +2011,7 @@
       "lat": 44.3845972,
       "lon": 11.939741,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2037,7 +2038,7 @@
       "lat": 44.9277679,
       "lon": 9.9084695,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2096,7 +2097,7 @@
       "lat": 44.1391049,
       "lon": 12.2678092,
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2131,7 +2132,7 @@
       "lat": 46.1428082,
       "lon": 12.2031624,
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2174,7 +2175,7 @@
       "lat": 45.4360509,
       "lon": 9.3019597,
       "first_seen": "2026-09-15",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2317,7 +2318,7 @@
       "lat": 41.7897566,
       "lon": 12.7493942,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2344,7 +2345,7 @@
       "lat": 45.0918865,
       "lon": 7.7021655,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2411,7 +2412,7 @@
       "lat": 45.303853,
       "lon": 7.744719,
       "first_seen": "2026-09-28",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2438,7 +2439,7 @@
       "lat": 45.5798579,
       "lon": 9.2759842,
       "first_seen": "2026-09-28",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2465,7 +2466,7 @@
       "lat": 45.0390771,
       "lon": 7.6559661,
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2492,7 +2493,7 @@
       "lat": 45.2273772,
       "lon": 11.5397614,
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2547,7 +2548,7 @@
       "lat": 45.9785297,
       "lon": 10.2795299,
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2574,7 +2575,7 @@
       "lat": 44.7702318,
       "lon": 7.6789073,
       "first_seen": "2026-10-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2669,7 +2670,7 @@
       "lat": 45.7153324,
       "lon": 11.3615978,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2876,7 +2877,7 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2959,7 +2960,7 @@
       "lat": 43.232317,
       "lon": 12.7355191,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -2986,7 +2987,7 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3013,7 +3014,7 @@
       "lat": 41.6750029,
       "lon": 12.6076677,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3040,7 +3041,7 @@
       "lat": 45.5944025,
       "lon": 8.9126373,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3107,7 +3108,7 @@
       "lat": 45.659526,
       "lon": 11.8624283,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3250,7 +3251,7 @@
       "lat": 43.7664893,
       "lon": 11.0983513,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3277,7 +3278,7 @@
       "lat": 45.6885572,
       "lon": 9.8040661,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3304,7 +3305,7 @@
       "lat": 43.8953845,
       "lon": 11.3012354,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3359,7 +3360,7 @@
       "lat": 43.4025628,
       "lon": 13.5462668,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3386,7 +3387,7 @@
       "lat": 45.7883062,
       "lon": 9.8808071,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3417,7 +3418,7 @@
       "lat": 45.4947862,
       "lon": 10.3018743,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3472,7 +3473,7 @@
       "lat": 45.5511081,
       "lon": 8.7784799,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3499,7 +3500,7 @@
       "lat": 44.9044416,
       "lon": 11.6065882,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3558,7 +3559,7 @@
       "lat": 46.0081939,
       "lon": 11.8311197,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3585,7 +3586,7 @@
       "lat": 46.0081939,
       "lon": 11.8311197,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3612,7 +3613,7 @@
       "lat": 46.0081939,
       "lon": 11.8311197,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3639,7 +3640,7 @@
       "lat": 46.1707542,
       "lon": 12.3859213,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3666,7 +3667,7 @@
       "lat": 44.4431587,
       "lon": 10.1709865,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3725,7 +3726,7 @@
       "lat": 41.9223468,
       "lon": 12.4835045,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3752,7 +3753,7 @@
       "lat": 44.7703883,
       "lon": 7.78218,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3783,7 +3784,7 @@
       "lat": 46.110023,
       "lon": 11.1276198,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3811,13 +3812,14 @@
       "lon": 8.204159,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-04",
-      "status": "active",
+      "status": "removed",
       "price_history": [
         {
           "date": "2026-11-27",
           "price": 23990
         }
-      ]
+      ],
+      "removed_on": "2026-12-05"
     },
     "ff86cefa-8184-4a62-a97a-45cad5d54f17": {
       "id": "ff86cefa-8184-4a62-a97a-45cad5d54f17",
@@ -3837,7 +3839,7 @@
       "lat": 45.707691,
       "lon": 9.6887772,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3864,7 +3866,7 @@
       "lat": 45.644988,
       "lon": 11.7818926,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -3891,12 +3893,66 @@
       "lat": 45.4524257,
       "lon": 9.2060266,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
           "date": "2026-12-04",
           "price": 31500
+        }
+      ]
+    },
+    "990664f3-8098-4339-976d-bd1119587951": {
+      "id": "990664f3-8098-4339-976d-bd1119587951",
+      "title": "Toyota GT86 HKS Supercharger Pro Kit V2",
+      "price": 31000,
+      "currency": "EUR",
+      "year": 2018,
+      "mileage": 57000,
+      "city": "Castagneto Po",
+      "zip": "10090",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-hks-supercharger-pro-kit-v2-benzina-cat_ma70mo20150-990664f3-8098-4339-976d-bd1119587951",
+      "image": "data/images/990664f3-8098-4339-976d-bd1119587951.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 45.159251,
+      "lon": 7.889425,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-05",
+          "price": 31000
+        }
+      ]
+    },
+    "a1129d75-92ed-40f6-9a22-5b9ca49bdd54": {
+      "id": "a1129d75-92ed-40f6-9a22-5b9ca49bdd54",
+      "title": "Toyota GT86 GT86 2.0 Racing Edition",
+      "price": 28500,
+      "currency": "EUR",
+      "year": 2018,
+      "mileage": 117254,
+      "city": "Pesaro",
+      "zip": "61122",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-gt86-2-0-racing-edition-benzina-rosso-cat_ma70mo20150-a1129d75-92ed-40f6-9a22-5b9ca49bdd54",
+      "image": "data/images/a1129d75-92ed-40f6-9a22-5b9ca49bdd54.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 43.8857797,
+      "lon": 12.8699326,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-05",
+          "price": 28500
         }
       ]
     }
@@ -5346,6 +5402,20 @@
       "removed_ids": [
         "09bb6c14-b7e2-4158-8bb5-5642dfa327fe",
         "2b048dd9-c4af-4227-bd8a-97d000d9c80b"
+      ],
+      "reappeared_ids": []
+    },
+    {
+      "date": "2026-12-05",
+      "count": 60,
+      "median_price": 26900,
+      "new_ids": [
+        "990664f3-8098-4339-976d-bd1119587951",
+        "a1129d75-92ed-40f6-9a22-5b9ca49bdd54"
+      ],
+      "removed_ids": [
+        "e303528b-37cc-41c9-90e4-36b2937aece9",
+        "0ad2d31c-c419-44d3-8f9f-74390ff9a342"
       ],
       "reappeared_ids": []
     }

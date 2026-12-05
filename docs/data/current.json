@@ -1,12 +1,13 @@
 {
-  "updated_at": "2026-12-04T14:44:07.456696+00:00",
+  "updated_at": "2026-12-05T15:32:05.514089+00:00",
   "count": 60,
   "new_ids": [
-    "7bf7a599-2eed-4183-b0ee-c20e0e79b1c6"
+    "990664f3-8098-4339-976d-bd1119587951",
+    "a1129d75-92ed-40f6-9a22-5b9ca49bdd54"
   ],
   "removed_ids": [
-    "09bb6c14-b7e2-4158-8bb5-5642dfa327fe",
-    "2b048dd9-c4af-4227-bd8a-97d000d9c80b"
+    "e303528b-37cc-41c9-90e4-36b2937aece9",
+    "0ad2d31c-c419-44d3-8f9f-74390ff9a342"
   ],
   "listings": [
     {
@@ -27,7 +28,7 @@
       "lat": 43.8953845,
       "lon": 11.3012354,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -35,7 +36,7 @@
           "price": 16600
         }
       ],
-      "days_listed": 27,
+      "days_listed": 28,
       "days_listed_exact": true
     },
     {
@@ -56,7 +57,7 @@
       "lat": 45.7883062,
       "lon": 9.8808071,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -68,7 +69,7 @@
           "price": 17500
         }
       ],
-      "days_listed": 19,
+      "days_listed": 20,
       "days_listed_exact": true
     },
     {
@@ -89,7 +90,7 @@
       "lat": 41.6750029,
       "lon": 12.6076677,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -97,7 +98,7 @@
           "price": 18000
         }
       ],
-      "days_listed": 43,
+      "days_listed": 44,
       "days_listed_exact": true
     },
     {
@@ -118,7 +119,7 @@
       "lat": 45.7422895,
       "lon": 9.7593489,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -135,7 +136,7 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
+      "days_listed": 138
     },
     {
       "id": "3b70b478-face-40a2-a7c1-5a1e58e9bf46",
@@ -155,7 +156,7 @@
       "lat": 45.6885572,
       "lon": 9.8040661,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -163,7 +164,7 @@
           "price": 18900
         }
       ],
-      "days_listed": 29,
+      "days_listed": 30,
       "days_listed_exact": true
     },
     {
@@ -184,7 +185,7 @@
       "lat": 44.7009906,
       "lon": 7.847054,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -197,7 +198,7 @@
         }
       ],
       "days_listed_exact": true,
-      "days_listed": 134
+      "days_listed": 135
     },
     {
       "id": "24dc9adf-010b-48ff-803c-c031b85ba0aa",
@@ -217,7 +218,7 @@
       "lat": 43.4025628,
       "lon": 13.5462668,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -225,7 +226,7 @@
           "price": 19500
         }
       ],
-      "days_listed": 23,
+      "days_listed": 24,
       "days_listed_exact": true
     },
     {
@@ -246,7 +247,7 @@
       "lat": 44.9044416,
       "lon": 11.6065882,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -258,7 +259,7 @@
           "price": 19500
         }
       ],
-      "days_listed": 14,
+      "days_listed": 15,
       "days_listed_exact": true
     },
     {
@@ -279,7 +280,7 @@
       "lat": 45.6885572,
       "lon": 9.8040661,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -291,7 +292,7 @@
           "price": 19900
         }
       ],
-      "days_listed": 108,
+      "days_listed": 109,
       "days_listed_exact": true
     },
     {
@@ -312,7 +313,7 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -320,7 +321,7 @@
           "price": 19995
         }
       ],
-      "days_listed": 50,
+      "days_listed": 51,
       "days_listed_exact": true
     },
     {
@@ -341,7 +342,7 @@
       "lat": 45.4629435,
       "lon": 11.4545974,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -350,7 +351,7 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
+      "days_listed": 138
     },
     {
       "id": "65ad98e1-0b6c-4978-a43f-3537b6e6ce25",
@@ -370,7 +371,7 @@
       "lat": 45.6885572,
       "lon": 9.8040661,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -383,36 +384,7 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
-    },
-    {
-      "id": "b87d79b1-2884-4f72-b437-937910b55a23",
-      "title": "Toyota GT86 GT86 2.0 200CV **LIMITED EDITION ORANGE**",
-      "price": 21500,
-      "currency": "EUR",
-      "year": 2013,
-      "mileage": 108224,
-      "city": "Fonzaso - Belluno",
-      "zip": "32030",
-      "country": "IT",
-      "seller_type": "dealer",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-gt86-2-0-200cv-limited-edition-orange-benzina-arancione-cat_ma70mo20150-b87d79b1-2884-4f72-b437-937910b55a23",
-      "image": "data/images/b87d79b1-2884-4f72-b437-937910b55a23.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 46.0081939,
-      "lon": 11.8311197,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-11-23",
-          "price": 21500
-        }
-      ],
-      "days_listed": 12,
-      "days_listed_exact": true
+      "days_listed": 138
     },
     {
       "id": "5bb04704-ea2b-45c7-8240-d0f77eadb0a8",
@@ -432,7 +404,7 @@
       "lat": 46.0081939,
       "lon": 11.8311197,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -440,40 +412,36 @@
           "price": 21500
         }
       ],
-      "days_listed": 12,
+      "days_listed": 13,
       "days_listed_exact": true
     },
     {
-      "id": "e303528b-37cc-41c9-90e4-36b2937aece9",
-      "title": "Toyota GT86 2.0 PERLA WHITE CERCHI IN SEDE",
-      "price": 22900,
+      "id": "b87d79b1-2884-4f72-b437-937910b55a23",
+      "title": "Toyota GT86 GT86 2.0 200CV **LIMITED EDITION ORANGE**",
+      "price": 21500,
       "currency": "EUR",
       "year": 2013,
-      "mileage": 115900,
-      "city": "San Paolo D'Argon - Bergamo",
-      "zip": "24069",
+      "mileage": 108224,
+      "city": "Fonzaso - Belluno",
+      "zip": "32030",
       "country": "IT",
       "seller_type": "dealer",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-perla-white-cerchi-in-sede-benzina-bianco-cat_ma70mo20150-e303528b-37cc-41c9-90e4-36b2937aece9",
-      "image": "data/images/e303528b-37cc-41c9-90e4-36b2937aece9.webp",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-gt86-2-0-200cv-limited-edition-orange-benzina-arancione-cat_ma70mo20150-b87d79b1-2884-4f72-b437-937910b55a23",
+      "image": "data/images/b87d79b1-2884-4f72-b437-937910b55a23.webp",
       "transmission": "Manuale",
       "fuel": "Benzina",
-      "lat": 45.6885572,
-      "lon": 9.8040661,
-      "first_seen": "2026-08-05",
-      "last_seen": "2026-12-04",
+      "lat": 46.0081939,
+      "lon": 11.8311197,
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
-          "date": "2026-08-05",
-          "price": 23900
-        },
-        {
-          "date": "2026-09-03",
-          "price": 22900
+          "date": "2026-11-23",
+          "price": 21500
         }
       ],
-      "days_listed": 122,
+      "days_listed": 13,
       "days_listed_exact": true
     },
     {
@@ -494,7 +462,7 @@
       "lat": 46.1428082,
       "lon": 12.2031624,
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -518,41 +486,8 @@
           "price": 22900
         }
       ],
-      "days_listed": 82,
+      "days_listed": 83,
       "days_listed_exact": true
-    },
-    {
-      "id": "21083cf6-7a0e-4ded-b06e-c59fc98291c8",
-      "title": "Toyota GT86 2.0 Rock&Road auto",
-      "price": 23000,
-      "currency": "EUR",
-      "year": 2017,
-      "mileage": 108000,
-      "city": "Verona",
-      "zip": "37135",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-rockroad-auto-benzina-cat_ma70mo20150-21083cf6-7a0e-4ded-b06e-c59fc98291c8",
-      "image": "data/images/21083cf6-7a0e-4ded-b06e-c59fc98291c8.webp",
-      "transmission": "Automatico",
-      "fuel": "Benzina",
-      "lat": 45.3983336,
-      "lon": 10.985279,
-      "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-07-21",
-          "price": 25000
-        },
-        {
-          "date": "2026-09-29",
-          "price": 23000
-        }
-      ],
-      "days_listed_exact": false,
-      "days_listed": 137
     },
     {
       "id": "76d8c67f-4949-4e4c-8636-9d33ee092275",
@@ -572,7 +507,7 @@
       "lat": 43.2588589,
       "lon": 13.5068436,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -585,7 +520,40 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
+      "days_listed": 138
+    },
+    {
+      "id": "21083cf6-7a0e-4ded-b06e-c59fc98291c8",
+      "title": "Toyota GT86 2.0 Rock&Road auto",
+      "price": 23000,
+      "currency": "EUR",
+      "year": 2017,
+      "mileage": 108000,
+      "city": "Verona",
+      "zip": "37135",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-rockroad-auto-benzina-cat_ma70mo20150-21083cf6-7a0e-4ded-b06e-c59fc98291c8",
+      "image": "data/images/21083cf6-7a0e-4ded-b06e-c59fc98291c8.webp",
+      "transmission": "Automatico",
+      "fuel": "Benzina",
+      "lat": 45.3983336,
+      "lon": 10.985279,
+      "first_seen": "2026-07-21",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-07-21",
+          "price": 25000
+        },
+        {
+          "date": "2026-09-29",
+          "price": 23000
+        }
+      ],
+      "days_listed_exact": false,
+      "days_listed": 138
     },
     {
       "id": "b5b7b901-e063-4285-bb35-ba5127d336d2",
@@ -605,7 +573,7 @@
       "lat": 46.4857598,
       "lon": 11.3486521,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -614,7 +582,7 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
+      "days_listed": 138
     },
     {
       "id": "0f67c025-30ee-43f9-9507-577934cd4bf0",
@@ -634,7 +602,7 @@
       "lat": 46.1707542,
       "lon": 12.3859213,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -642,7 +610,7 @@
           "price": 23900
         }
       ],
-      "days_listed": 12,
+      "days_listed": 13,
       "days_listed_exact": true
     },
     {
@@ -663,7 +631,7 @@
       "lat": 46.0081939,
       "lon": 11.8311197,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -671,36 +639,7 @@
           "price": 23900
         }
       ],
-      "days_listed": 12,
-      "days_listed_exact": true
-    },
-    {
-      "id": "0ad2d31c-c419-44d3-8f9f-74390ff9a342",
-      "title": "Toyota GT86 GT86 2.0 Rock&Road 200cv manuale UNICOPR, SERVICE TOYOTA, PERMUTE",
-      "price": 23990,
-      "currency": "EUR",
-      "year": 2019,
-      "mileage": 92000,
-      "city": "Asti - At",
-      "zip": "14100",
-      "country": "IT",
-      "seller_type": "dealer",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-gt86-2-0-rockroad-200cv-manuale-unicopr-service-toyota-permute-benzina-nero-cat_ma70mo20150-0ad2d31c-c419-44d3-8f9f-74390ff9a342",
-      "image": "data/images/0ad2d31c-c419-44d3-8f9f-74390ff9a342.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 44.9019215,
-      "lon": 8.204159,
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 23990
-        }
-      ],
-      "days_listed": 8,
+      "days_listed": 13,
       "days_listed_exact": true
     },
     {
@@ -721,7 +660,7 @@
       "lat": 43.1572625,
       "lon": 12.460626,
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -729,36 +668,7 @@
           "price": 24500
         }
       ],
-      "days_listed": 124,
-      "days_listed_exact": true
-    },
-    {
-      "id": "b4689dde-4ff4-4558-a8e8-79865b95d341",
-      "title": "Toyota GT86 2.0",
-      "price": 24500,
-      "currency": "EUR",
-      "year": 2015,
-      "mileage": 120000,
-      "city": "BS",
-      "zip": "25010",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-benzina-cat_ma70mo20150-b4689dde-4ff4-4558-a8e8-79865b95d341",
-      "image": "data/images/b4689dde-4ff4-4558-a8e8-79865b95d341.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 45.4947862,
-      "lon": 10.3018743,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-11-16",
-          "price": 24500
-        }
-      ],
-      "days_listed": 19,
+      "days_listed": 125,
       "days_listed_exact": true
     },
     {
@@ -779,7 +689,7 @@
       "lat": 44.1449543,
       "lon": 12.2226396,
       "first_seen": "2026-08-29",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -791,7 +701,36 @@
           "price": 24500
         }
       ],
-      "days_listed": 98,
+      "days_listed": 99,
+      "days_listed_exact": true
+    },
+    {
+      "id": "b4689dde-4ff4-4558-a8e8-79865b95d341",
+      "title": "Toyota GT86 2.0",
+      "price": 24500,
+      "currency": "EUR",
+      "year": 2015,
+      "mileage": 120000,
+      "city": "BS",
+      "zip": "25010",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-benzina-cat_ma70mo20150-b4689dde-4ff4-4558-a8e8-79865b95d341",
+      "image": "data/images/b4689dde-4ff4-4558-a8e8-79865b95d341.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 45.4947862,
+      "lon": 10.3018743,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-11-16",
+          "price": 24500
+        }
+      ],
+      "days_listed": 20,
       "days_listed_exact": true
     },
     {
@@ -812,7 +751,7 @@
       "lat": 46.110023,
       "lon": 11.1276198,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -820,81 +759,7 @@
           "price": 24800
         }
       ],
-      "days_listed": 10,
-      "days_listed_exact": true
-    },
-    {
-      "id": "05769d75-9b38-483c-8ab4-00f8cfdac0ca",
-      "title": "Toyota GT86 2.0",
-      "price": 25000,
-      "currency": "EUR",
-      "year": 2012,
-      "mileage": 140000,
-      "city": "San Martino di Lupari",
-      "zip": "35018",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-benzina-cat_ma70mo20150-05769d75-9b38-483c-8ab4-00f8cfdac0ca",
-      "image": "data/images/05769d75-9b38-483c-8ab4-00f8cfdac0ca.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 45.659526,
-      "lon": 11.8624283,
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-11-03",
-          "price": 27000
-        },
-        {
-          "date": "2026-11-23",
-          "price": 25000
-        }
-      ],
-      "days_listed": 32,
-      "days_listed_exact": true
-    },
-    {
-      "id": "0a6eb69f-1950-4f86-9f47-4d2260e90418",
-      "title": "Toyota GT86 Racing Edition Manuale",
-      "price": 25000,
-      "currency": "EUR",
-      "year": 2018,
-      "mileage": 136000,
-      "city": "Torino",
-      "zip": "10154",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-racing-edition-manuale-benzina-cat_ma70mo20150-0a6eb69f-1950-4f86-9f47-4d2260e90418",
-      "image": "data/images/0a6eb69f-1950-4f86-9f47-4d2260e90418.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 45.0918865,
-      "lon": 7.7021655,
-      "first_seen": "2026-09-24",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-09-24",
-          "price": 28000
-        },
-        {
-          "date": "2026-10-07",
-          "price": 27000
-        },
-        {
-          "date": "2026-10-14",
-          "price": 26400
-        },
-        {
-          "date": "2026-12-04",
-          "price": 25000
-        }
-      ],
-      "days_listed": 72,
+      "days_listed": 11,
       "days_listed_exact": true
     },
     {
@@ -915,7 +780,7 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -923,7 +788,81 @@
           "price": 25000
         }
       ],
-      "days_listed": 44,
+      "days_listed": 45,
+      "days_listed_exact": true
+    },
+    {
+      "id": "0a6eb69f-1950-4f86-9f47-4d2260e90418",
+      "title": "Toyota GT86 Racing Edition Manuale",
+      "price": 25000,
+      "currency": "EUR",
+      "year": 2018,
+      "mileage": 136000,
+      "city": "Torino",
+      "zip": "10154",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-racing-edition-manuale-benzina-cat_ma70mo20150-0a6eb69f-1950-4f86-9f47-4d2260e90418",
+      "image": "data/images/0a6eb69f-1950-4f86-9f47-4d2260e90418.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 45.0918865,
+      "lon": 7.7021655,
+      "first_seen": "2026-09-24",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-09-24",
+          "price": 28000
+        },
+        {
+          "date": "2026-10-07",
+          "price": 27000
+        },
+        {
+          "date": "2026-10-14",
+          "price": 26400
+        },
+        {
+          "date": "2026-12-04",
+          "price": 25000
+        }
+      ],
+      "days_listed": 73,
+      "days_listed_exact": true
+    },
+    {
+      "id": "05769d75-9b38-483c-8ab4-00f8cfdac0ca",
+      "title": "Toyota GT86 2.0",
+      "price": 25000,
+      "currency": "EUR",
+      "year": 2012,
+      "mileage": 140000,
+      "city": "San Martino di Lupari",
+      "zip": "35018",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-benzina-cat_ma70mo20150-05769d75-9b38-483c-8ab4-00f8cfdac0ca",
+      "image": "data/images/05769d75-9b38-483c-8ab4-00f8cfdac0ca.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 45.659526,
+      "lon": 11.8624283,
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-11-03",
+          "price": 27000
+        },
+        {
+          "date": "2026-11-23",
+          "price": 25000
+        }
+      ],
+      "days_listed": 33,
       "days_listed_exact": true
     },
     {
@@ -944,7 +883,7 @@
       "lat": 44.663551,
       "lon": 10.8843845,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -953,7 +892,7 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
+      "days_listed": 138
     },
     {
       "id": "3c1ba207-8928-461a-9a4a-c55d6b16263f",
@@ -973,7 +912,7 @@
       "lat": null,
       "lon": null,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -986,40 +925,7 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
-    },
-    {
-      "id": "aa7da94c-1437-49e5-91a4-9ab1caddb511",
-      "title": "Toyota GT86 GT 86 2012 2.0",
-      "price": 26900,
-      "currency": "EUR",
-      "year": 2012,
-      "mileage": 70000,
-      "city": "Fiorenzuola d'Arda",
-      "zip": "29017",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-gt-86-2012-2-0-benzina-nero-cat_ma70mo20150-aa7da94c-1437-49e5-91a4-9ab1caddb511",
-      "image": "data/images/aa7da94c-1437-49e5-91a4-9ab1caddb511.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 44.9277679,
-      "lon": 9.9084695,
-      "first_seen": "2026-09-10",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-09-10",
-          "price": 27500
-        },
-        {
-          "date": "2026-11-14",
-          "price": 26900
-        }
-      ],
-      "days_listed": 86,
-      "days_listed_exact": true
+      "days_listed": 138
     },
     {
       "id": "40af5b88-3852-427f-b3ab-287d110c10c1",
@@ -1039,7 +945,7 @@
       "lat": 37.5020618,
       "lon": 15.012498,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1047,7 +953,40 @@
           "price": 26900
         }
       ],
-      "days_listed": 93,
+      "days_listed": 94,
+      "days_listed_exact": true
+    },
+    {
+      "id": "aa7da94c-1437-49e5-91a4-9ab1caddb511",
+      "title": "Toyota GT86 GT 86 2012 2.0",
+      "price": 26900,
+      "currency": "EUR",
+      "year": 2012,
+      "mileage": 70000,
+      "city": "Fiorenzuola d'Arda",
+      "zip": "29017",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-gt-86-2012-2-0-benzina-nero-cat_ma70mo20150-aa7da94c-1437-49e5-91a4-9ab1caddb511",
+      "image": "data/images/aa7da94c-1437-49e5-91a4-9ab1caddb511.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 44.9277679,
+      "lon": 9.9084695,
+      "first_seen": "2026-09-10",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-09-10",
+          "price": 27500
+        },
+        {
+          "date": "2026-11-14",
+          "price": 26900
+        }
+      ],
+      "days_listed": 87,
       "days_listed_exact": true
     },
     {
@@ -1068,7 +1007,7 @@
       "lat": 43.232317,
       "lon": 12.7355191,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1076,7 +1015,7 @@
           "price": 27000
         }
       ],
-      "days_listed": 44,
+      "days_listed": 45,
       "days_listed_exact": true
     },
     {
@@ -1097,7 +1036,7 @@
       "lat": 45.644988,
       "lon": 11.7818926,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1105,7 +1044,7 @@
           "price": 27500
         }
       ],
-      "days_listed": 5,
+      "days_listed": 6,
       "days_listed_exact": true
     },
     {
@@ -1126,7 +1065,7 @@
       "lat": 45.5511081,
       "lon": 8.7784799,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1134,7 +1073,7 @@
           "price": 27900
         }
       ],
-      "days_listed": 16,
+      "days_listed": 17,
       "days_listed_exact": true
     },
     {
@@ -1155,7 +1094,7 @@
       "lat": 45.707691,
       "lon": 9.6887772,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1163,7 +1102,7 @@
           "price": 27990
         }
       ],
-      "days_listed": 8,
+      "days_listed": 9,
       "days_listed_exact": true
     },
     {
@@ -1184,7 +1123,7 @@
       "lat": 44.4431587,
       "lon": 10.1709865,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1192,7 +1131,7 @@
           "price": 28000
         }
       ],
-      "days_listed": 12,
+      "days_listed": 13,
       "days_listed_exact": true
     },
     {
@@ -1213,7 +1152,7 @@
       "lat": 45.5944025,
       "lon": 8.9126373,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1233,73 +1172,36 @@
           "price": 28500
         }
       ],
-      "days_listed": 39,
+      "days_listed": 40,
       "days_listed_exact": true
     },
     {
-      "id": "d5465bce-fc97-4b0f-a68a-5033bcdc467f",
-      "title": "Toyota GT86 2.0 Rock&Road",
-      "price": 29000,
+      "id": "a1129d75-92ed-40f6-9a22-5b9ca49bdd54",
+      "title": "Toyota GT86 GT86 2.0 Racing Edition",
+      "price": 28500,
       "currency": "EUR",
       "year": 2018,
-      "mileage": 31000,
-      "city": "Piove di Sacco",
-      "zip": "35028",
+      "mileage": 117254,
+      "city": "Pesaro",
+      "zip": "61122",
       "country": "IT",
       "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-rockroad-benzina-grigio-cat_ma70mo20150-d5465bce-fc97-4b0f-a68a-5033bcdc467f",
-      "image": "data/images/d5465bce-fc97-4b0f-a68a-5033bcdc467f.webp",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-gt86-2-0-racing-edition-benzina-rosso-cat_ma70mo20150-a1129d75-92ed-40f6-9a22-5b9ca49bdd54",
+      "image": "data/images/a1129d75-92ed-40f6-9a22-5b9ca49bdd54.webp",
       "transmission": "Manuale",
       "fuel": "Benzina",
-      "lat": 45.2941779,
-      "lon": 12.0326467,
-      "first_seen": "2026-08-31",
-      "last_seen": "2026-12-04",
+      "lat": 43.8857797,
+      "lon": 12.8699326,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
-          "date": "2026-08-31",
-          "price": 29000
+          "date": "2026-12-05",
+          "price": 28500
         }
       ],
-      "days_listed": 96,
-      "days_listed_exact": true
-    },
-    {
-      "id": "9de9d50a-15ff-4f04-851c-388bb359ab8d",
-      "title": "Toyota GT86 Rock&road",
-      "price": 29000,
-      "currency": "EUR",
-      "year": 2019,
-      "mileage": 32000,
-      "city": "Cesena",
-      "zip": "47521",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-rockroad-benzina-cat_ma70mo20150-9de9d50a-15ff-4f04-851c-388bb359ab8d",
-      "image": "data/images/9de9d50a-15ff-4f04-851c-388bb359ab8d.webp",
-      "transmission": "Automatico",
-      "fuel": "Benzina",
-      "lat": 44.1391049,
-      "lon": 12.2678092,
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-09-14",
-          "price": 30000
-        },
-        {
-          "date": "2026-10-05",
-          "price": 29500
-        },
-        {
-          "date": "2026-11-10",
-          "price": 29000
-        }
-      ],
-      "days_listed": 82,
+      "days_listed": 1,
       "days_listed_exact": true
     },
     {
@@ -1320,7 +1222,7 @@
       "lat": 45.9785297,
       "lon": 10.2795299,
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1328,36 +1230,73 @@
           "price": 29000
         }
       ],
-      "days_listed": 63,
+      "days_listed": 64,
       "days_listed_exact": true
     },
     {
-      "id": "1e722c89-4117-49e7-8dd4-a4bc2a1ff03c",
-      "title": "Toyota GT86",
-      "price": 29500,
+      "id": "9de9d50a-15ff-4f04-851c-388bb359ab8d",
+      "title": "Toyota GT86 Rock&road",
+      "price": 29000,
       "currency": "EUR",
-      "year": 2012,
-      "mileage": 83000,
-      "city": "Roma",
-      "zip": "00197",
+      "year": 2019,
+      "mileage": 32000,
+      "city": "Cesena",
+      "zip": "47521",
       "country": "IT",
       "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-benzina-arancione-cat_ma70mo20150-1e722c89-4117-49e7-8dd4-a4bc2a1ff03c",
-      "image": "data/images/1e722c89-4117-49e7-8dd4-a4bc2a1ff03c.webp",
-      "transmission": "Manuale",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-rockroad-benzina-cat_ma70mo20150-9de9d50a-15ff-4f04-851c-388bb359ab8d",
+      "image": "data/images/9de9d50a-15ff-4f04-851c-388bb359ab8d.webp",
+      "transmission": "Automatico",
       "fuel": "Benzina",
-      "lat": 41.9223468,
-      "lon": 12.4835045,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
+      "lat": 44.1391049,
+      "lon": 12.2678092,
+      "first_seen": "2026-09-14",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
-          "date": "2026-11-23",
+          "date": "2026-09-14",
+          "price": 30000
+        },
+        {
+          "date": "2026-10-05",
           "price": 29500
+        },
+        {
+          "date": "2026-11-10",
+          "price": 29000
         }
       ],
-      "days_listed": 12,
+      "days_listed": 83,
+      "days_listed_exact": true
+    },
+    {
+      "id": "d5465bce-fc97-4b0f-a68a-5033bcdc467f",
+      "title": "Toyota GT86 2.0 Rock&Road",
+      "price": 29000,
+      "currency": "EUR",
+      "year": 2018,
+      "mileage": 31000,
+      "city": "Piove di Sacco",
+      "zip": "35028",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-rockroad-benzina-grigio-cat_ma70mo20150-d5465bce-fc97-4b0f-a68a-5033bcdc467f",
+      "image": "data/images/d5465bce-fc97-4b0f-a68a-5033bcdc467f.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 45.2941779,
+      "lon": 12.0326467,
+      "first_seen": "2026-08-31",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-08-31",
+          "price": 29000
+        }
+      ],
+      "days_listed": 97,
       "days_listed_exact": true
     },
     {
@@ -1378,7 +1317,7 @@
       "lat": 45.7153324,
       "lon": 11.3615978,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1398,7 +1337,36 @@
           "price": 29500
         }
       ],
-      "days_listed": 60,
+      "days_listed": 61,
+      "days_listed_exact": true
+    },
+    {
+      "id": "1e722c89-4117-49e7-8dd4-a4bc2a1ff03c",
+      "title": "Toyota GT86",
+      "price": 29500,
+      "currency": "EUR",
+      "year": 2012,
+      "mileage": 83000,
+      "city": "Roma",
+      "zip": "00197",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-benzina-arancione-cat_ma70mo20150-1e722c89-4117-49e7-8dd4-a4bc2a1ff03c",
+      "image": "data/images/1e722c89-4117-49e7-8dd4-a4bc2a1ff03c.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 41.9223468,
+      "lon": 12.4835045,
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-11-23",
+          "price": 29500
+        }
+      ],
+      "days_listed": 13,
       "days_listed_exact": true
     },
     {
@@ -1419,7 +1387,7 @@
       "lat": 45.4360509,
       "lon": 9.3019597,
       "first_seen": "2026-09-15",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1431,7 +1399,7 @@
           "price": 29750
         }
       ],
-      "days_listed": 81,
+      "days_listed": 82,
       "days_listed_exact": true
     },
     {
@@ -1452,7 +1420,7 @@
       "lat": 45.0390771,
       "lon": 7.6559661,
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1460,48 +1428,7 @@
           "price": 29900
         }
       ],
-      "days_listed": 65,
-      "days_listed_exact": true
-    },
-    {
-      "id": "532c376b-67f7-40b0-9c88-bdef4e2e6e8e",
-      "title": "Toyota GT86 2.0 Racing",
-      "price": 30000,
-      "currency": "EUR",
-      "year": 2017,
-      "mileage": 122000,
-      "city": "Racconigi",
-      "zip": "12035",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-racing-benzina-cat_ma70mo20150-532c376b-67f7-40b0-9c88-bdef4e2e6e8e",
-      "image": "data/images/532c376b-67f7-40b0-9c88-bdef4e2e6e8e.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 44.7702318,
-      "lon": 7.6789073,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-10-04",
-          "price": 34500
-        },
-        {
-          "date": "2026-11-12",
-          "price": 33500
-        },
-        {
-          "date": "2026-11-28",
-          "price": 33000
-        },
-        {
-          "date": "2026-12-04",
-          "price": 30000
-        }
-      ],
-      "days_listed": 62,
+      "days_listed": 66,
       "days_listed_exact": true
     },
     {
@@ -1522,7 +1449,7 @@
       "lat": 44.4625625,
       "lon": 10.6223949,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1534,7 +1461,48 @@
           "price": 30000
         }
       ],
-      "days_listed": 93,
+      "days_listed": 94,
+      "days_listed_exact": true
+    },
+    {
+      "id": "532c376b-67f7-40b0-9c88-bdef4e2e6e8e",
+      "title": "Toyota GT86 2.0 Racing",
+      "price": 30000,
+      "currency": "EUR",
+      "year": 2017,
+      "mileage": 122000,
+      "city": "Racconigi",
+      "zip": "12035",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-racing-benzina-cat_ma70mo20150-532c376b-67f7-40b0-9c88-bdef4e2e6e8e",
+      "image": "data/images/532c376b-67f7-40b0-9c88-bdef4e2e6e8e.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 44.7702318,
+      "lon": 7.6789073,
+      "first_seen": "2026-10-04",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-10-04",
+          "price": 34500
+        },
+        {
+          "date": "2026-11-12",
+          "price": 33500
+        },
+        {
+          "date": "2026-11-28",
+          "price": 33000
+        },
+        {
+          "date": "2026-12-04",
+          "price": 30000
+        }
+      ],
+      "days_listed": 63,
       "days_listed_exact": true
     },
     {
@@ -1555,7 +1523,7 @@
       "lat": 41.9576157,
       "lon": 12.5281314,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1572,36 +1540,7 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
-    },
-    {
-      "id": "96cd36d1-91d5-4db1-93e3-063ec4099449",
-      "title": "Toyota GT86 2.0 Rock&Road DETAILING",
-      "price": 31000,
-      "currency": "EUR",
-      "year": 2017,
-      "mileage": 90000,
-      "city": "Borgo Veneto",
-      "zip": "35046",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-rockroad-detailing-benzina-nero-cat_ma70mo20150-96cd36d1-91d5-4db1-93e3-063ec4099449",
-      "image": "data/images/96cd36d1-91d5-4db1-93e3-063ec4099449.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 45.2273772,
-      "lon": 11.5397614,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-10-02",
-          "price": 31000
-        }
-      ],
-      "days_listed": 64,
-      "days_listed_exact": true
+      "days_listed": 138
     },
     {
       "id": "9405823f-4852-4370-a383-15f7f7e28117",
@@ -1621,7 +1560,7 @@
       "lat": 44.4061949,
       "lon": 8.9425704,
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1629,7 +1568,65 @@
           "price": 31000
         }
       ],
-      "days_listed": 117,
+      "days_listed": 118,
+      "days_listed_exact": true
+    },
+    {
+      "id": "96cd36d1-91d5-4db1-93e3-063ec4099449",
+      "title": "Toyota GT86 2.0 Rock&Road DETAILING",
+      "price": 31000,
+      "currency": "EUR",
+      "year": 2017,
+      "mileage": 90000,
+      "city": "Borgo Veneto",
+      "zip": "35046",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-rockroad-detailing-benzina-nero-cat_ma70mo20150-96cd36d1-91d5-4db1-93e3-063ec4099449",
+      "image": "data/images/96cd36d1-91d5-4db1-93e3-063ec4099449.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 45.2273772,
+      "lon": 11.5397614,
+      "first_seen": "2026-10-02",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-10-02",
+          "price": 31000
+        }
+      ],
+      "days_listed": 65,
+      "days_listed_exact": true
+    },
+    {
+      "id": "990664f3-8098-4339-976d-bd1119587951",
+      "title": "Toyota GT86 HKS Supercharger Pro Kit V2",
+      "price": 31000,
+      "currency": "EUR",
+      "year": 2018,
+      "mileage": 57000,
+      "city": "Castagneto Po",
+      "zip": "10090",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-hks-supercharger-pro-kit-v2-benzina-cat_ma70mo20150-990664f3-8098-4339-976d-bd1119587951",
+      "image": "data/images/990664f3-8098-4339-976d-bd1119587951.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 45.159251,
+      "lon": 7.889425,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-05",
+          "price": 31000
+        }
+      ],
+      "days_listed": 1,
       "days_listed_exact": true
     },
     {
@@ -1650,7 +1647,7 @@
       "lat": 45.4524257,
       "lon": 9.2060266,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1658,7 +1655,7 @@
           "price": 31500
         }
       ],
-      "days_listed": 1,
+      "days_listed": 2,
       "days_listed_exact": true
     },
     {
@@ -1679,7 +1676,7 @@
       "lat": 41.7897566,
       "lon": 12.7493942,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1687,7 +1684,7 @@
           "price": 32000
         }
       ],
-      "days_listed": 72,
+      "days_listed": 73,
       "days_listed_exact": true
     },
     {
@@ -1708,7 +1705,7 @@
       "lat": 44.3845972,
       "lon": 11.939741,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1716,7 +1713,7 @@
           "price": 33900
         }
       ],
-      "days_listed": 89,
+      "days_listed": 90,
       "days_listed_exact": true
     },
     {
@@ -1737,7 +1734,7 @@
       "lat": 45.5798579,
       "lon": 9.2759842,
       "first_seen": "2026-09-28",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1745,7 +1742,7 @@
           "price": 34000
         }
       ],
-      "days_listed": 68,
+      "days_listed": 69,
       "days_listed_exact": true
     },
     {
@@ -1766,7 +1763,7 @@
       "lat": 45.6968629,
       "lon": 8.8042733,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1775,36 +1772,7 @@
         }
       ],
       "days_listed_exact": false,
-      "days_listed": 137
-    },
-    {
-      "id": "df6510fb-fe14-42e7-9b3a-6d8604744339",
-      "title": "Toyota GT86 2.0 Rock&Road my19",
-      "price": 35000,
-      "currency": "EUR",
-      "year": 2019,
-      "mileage": 95000,
-      "city": "Magione",
-      "zip": "06063",
-      "country": "IT",
-      "seller_type": "private",
-      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-rockroad-my19-benzina-cat_ma70mo20150-df6510fb-fe14-42e7-9b3a-6d8604744339",
-      "image": "data/images/df6510fb-fe14-42e7-9b3a-6d8604744339.webp",
-      "transmission": "Manuale",
-      "fuel": "Benzina",
-      "lat": 43.1331981,
-      "lon": 12.2088404,
-      "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
-      "status": "active",
-      "price_history": [
-        {
-          "date": "2026-07-21",
-          "price": 35000
-        }
-      ],
-      "days_listed_exact": false,
-      "days_listed": 137
+      "days_listed": 138
     },
     {
       "id": "735ab869-fb30-4dd5-b0f5-688b380123b2",
@@ -1824,7 +1792,7 @@
       "lat": 44.7703883,
       "lon": 7.78218,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1836,8 +1804,37 @@
           "price": 35000
         }
       ],
-      "days_listed": 11,
+      "days_listed": 12,
       "days_listed_exact": true
+    },
+    {
+      "id": "df6510fb-fe14-42e7-9b3a-6d8604744339",
+      "title": "Toyota GT86 2.0 Rock&Road my19",
+      "price": 35000,
+      "currency": "EUR",
+      "year": 2019,
+      "mileage": 95000,
+      "city": "Magione",
+      "zip": "06063",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-rockroad-my19-benzina-cat_ma70mo20150-df6510fb-fe14-42e7-9b3a-6d8604744339",
+      "image": "data/images/df6510fb-fe14-42e7-9b3a-6d8604744339.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": 43.1331981,
+      "lon": 12.2088404,
+      "first_seen": "2026-07-21",
+      "last_seen": "2026-12-05",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-07-21",
+          "price": 35000
+        }
+      ],
+      "days_listed_exact": false,
+      "days_listed": 138
     },
     {
       "id": "df52d719-ff10-4a97-8ca3-6a0e9c3c837a",
@@ -1857,7 +1854,7 @@
       "lat": 45.303853,
       "lon": 7.744719,
       "first_seen": "2026-09-28",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1865,7 +1862,7 @@
           "price": 37000
         }
       ],
-      "days_listed": 68,
+      "days_listed": 69,
       "days_listed_exact": true
     },
     {
@@ -1886,7 +1883,7 @@
       "lat": 43.7664893,
       "lon": 11.0983513,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "active",
       "price_history": [
         {
@@ -1894,7 +1891,7 @@
           "price": 45000
         }
       ],
-      "days_listed": 30,
+      "days_listed": 31,
       "days_listed_exact": true
     }
   ]
