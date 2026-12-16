@@ -3001,7 +3001,7 @@
       "lon": null,
       "first_seen": "2026-10-22",
       "last_seen": "2026-12-16",
-      "status": "active",
+      "status": "removed",
       "price_history": [
         {
           "date": "2026-10-22",
@@ -3015,7 +3015,8 @@
           "date": "2026-12-16",
           "price": 21500
         }
-      ]
+      ],
+      "removed_on": "2026-12-16"
     },
     "091f992a-6ade-4507-a280-7a635c3f49ec": {
       "id": "091f992a-6ade-4507-a280-7a635c3f49ec",
@@ -3592,7 +3593,7 @@
     "5bb04704-ea2b-45c7-8240-d0f77eadb0a8": {
       "id": "5bb04704-ea2b-45c7-8240-d0f77eadb0a8",
       "title": "Toyota GT86 GT86 2.0 200CV ** PELLE ALCANTARA**",
-      "price": 21500,
+      "price": 21000,
       "currency": "EUR",
       "year": 2013,
       "mileage": 122023,
@@ -3613,6 +3614,10 @@
         {
           "date": "2026-11-23",
           "price": 21500
+        },
+        {
+          "date": "2026-12-16",
+          "price": 21000
         }
       ]
     },
@@ -4221,6 +4226,33 @@
         {
           "date": "2026-12-15",
           "price": 30000
+        }
+      ]
+    },
+    "c9fdb20c-5c2f-4f8c-b063-06b76510ff00": {
+      "id": "c9fdb20c-5c2f-4f8c-b063-06b76510ff00",
+      "title": "Toyota GT86 2.0",
+      "price": 20500,
+      "currency": "EUR",
+      "year": 2013,
+      "mileage": 185000,
+      "city": "Volpago Del Monello",
+      "zip": "31040",
+      "country": "IT",
+      "seller_type": "private",
+      "url": "https://www.autoscout24.it/annunci/toyota-gt86-2-0-benzina-cat_ma70mo20150-c9fdb20c-5c2f-4f8c-b063-06b76510ff00",
+      "image": "data/images/c9fdb20c-5c2f-4f8c-b063-06b76510ff00.webp",
+      "transmission": "Manuale",
+      "fuel": "Benzina",
+      "lat": null,
+      "lon": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "price": 20500
         }
       ]
     }
@@ -5788,8 +5820,12 @@
       "date": "2026-12-16",
       "count": 64,
       "median_price": 26900,
-      "new_ids": [],
-      "removed_ids": [],
+      "new_ids": [
+        "c9fdb20c-5c2f-4f8c-b063-06b76510ff00"
+      ],
+      "removed_ids": [
+        "332d9a72-617a-4678-8fd5-61b66a414055"
+      ],
       "reappeared_ids": []
     }
   ]
