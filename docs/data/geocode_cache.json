@@ -550,5 +550,13 @@
   "23017|morbegno|it": {
     "lat": 46.1329751,
     "lon": 9.5697372
+  },
+  "20028|san vittore olona|it": {
+    "lat": 45.5855654,
+    "lon": 8.9433579
+  },
+  "37069|villafranca di verona|it": {
+    "lat": 45.3368744,
+    "lon": 10.8079603
   }
 }
